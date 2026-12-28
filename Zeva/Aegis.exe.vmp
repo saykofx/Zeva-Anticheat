@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Document Version="2">
+    <Protection InputFileName="build\Zeva.exe" Options="466688" VMCodeSectionName=".???" VMComplexity="20" VMInstances="1" LicenseDataFileName="build\Zeva.exe.vmp" OutputFileName="Zeva.exe">
+        <Messages>
+            <Message Id="0">[Aegis] Debuggers are not allowed.</Message>
+            <Message Id="1">[Aegis] Virtual machines are not allowed.</Message>
+            <Message Id="2">[Aegis] This copy of the bootstrapper is corrupted. Please redownload to play.</Message>
+        </Messages>
+        <Procedures>
+            <Procedure MapAddress="InitHMAC(void)" Options="0" />
+            <Procedure MapAddress="handleChallenge(class std::basic_string&lt;char,struct std::char_traits&lt;char&gt;,class std::allocator&lt;char&gt; &gt;)" Options="0" />
+            <Procedure MapAddress="ProjectZeva::Encryption::DecryptMessage(class std::vector&lt;unsigned char,class std::allocator&lt;unsigned char&gt; &gt;)" Options="0" />
+            <Procedure MapAddress="ProjectZeva::Encryption::EncryptMessage(char const *,unsigned char *)" Options="0" />
+            <Procedure MapAddress="Windows__Init(void)" Options="0" />
+            <Procedure MapAddress="VEH__Init(void)" Options="0" />
+            <Procedure MapAddress="Threads__Init(void)" Options="0" />
+            <Procedure MapAddress="Loader__Init(void)" Options="0" />
+            <Procedure MapAddress="Integrity__Init(void)" Options="0" />
+            <Procedure MapAddress="External__Init(void)" Options="0" />
+            <Procedure MapAddress="DirectX__Init(void)" Options="0" />
+            <Procedure MapAddress="AntiProxy__Init(void)" Options="0" />
+            <Procedure MapAddress="AntiDebug__Init(void)" Options="0" />
+            <Procedure MapAddress="EngineRendering__EngineInit(void)" Options="0" />
+            <Procedure MapAddress="PlayerController__EngineInit(void)" Options="0" />
+            <Procedure MapAddress="Travel__EngineInit(void)" Options="0" />
+            <Procedure MapAddress="UnrealFunctions__EngineInit(void)" Options="0" />
+            <Procedure MapAddress="Pak__UnpackInit(void)" Options="0" />
+            <Procedure MapAddress="ProjectZeva::Bootstrapper::Hooks::Init(void)" Options="0" />
+            <Procedure MapAddress="GetHWIDs(void)" Options="0" />
+            <Procedure MapAddress="VerifyModuleSignatures(void)" Options="0" />
+            <Procedure MapAddress="FIC__Init(void)" Options="0" />
+            <Procedure MapAddress="Send(class nlohmann::json_abi_v3_12_0::basic_json&lt;class std::map,class std::vector,class std::basic_string&lt;char,struct std::char_traits&lt;char&gt;,class std::allocator&lt;char&gt; &gt;,bool,__int64,unsigned __int64,double,class std::allocator,struct nlohmann::json_abi_v3_12_0::adl_serializer,class std::vector&lt;unsigned char,class std::allocator&lt;unsigned char&gt; &gt;,void&gt; &amp;)" Options="0" />
+        </Procedures>
+    </Protection>
+</Document>

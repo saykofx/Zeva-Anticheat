@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Z - Logging|Win32">
+      <Configuration>Z - Logging</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Z - Logging|x64">
+      <Configuration>Z - Logging</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5d834641-4e1d-4718-a911-c447ad699f68}</ProjectGuid>
+    <RootNamespace>Aegis</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Aegis</ProjectName>
+    <!-- Keep binary name Zeva.exe for launcher path <build>/Zeva/Zeva.exe -->
+    <TargetName>Zeva</TargetName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <IncludePath>.;$(VC_IncludePath);$(WindowsSDK_IncludePath);</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|x64'">
+    <OutDir>$(SolutionDir)$(Platform)\Logging\</OutDir>
+    <IntDir>$(Platform)\Logging\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WITH_LOGS;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ManifestFile>$(IntDir)$(TargetName)$(TargetExt).intermediate.manifest</ManifestFile>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>$(ProjectDir)\app.manifest</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Z - Logging|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WITH_LOGS;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ManifestFile>$(IntDir)$(TargetName)$(TargetExt).intermediate.manifest</ManifestFile>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>$(ProjectDir)\app.manifest</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AegisGuard\Source\Client\HWID.cpp" />
+    <ClCompile Include="AegisGuard\Source\Client\Integrity.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\Arena.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\BuildingOptions.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\SoftKillFov.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\Iris.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\Quickbar.cpp" />
+    <ClCompile Include="AegisGuard\Source\Modules\Vivox.cpp" />
+    <ClCompile Include="AegisGuard\Source\Threads\AntiDebug.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\IoStore.cpp" />
+    <ClCompile Include="AegisGuard\Source\Windows\AntiProxy.cpp" />
+    <ClCompile Include="AegisGuard\Source\Windows\DirectX.cpp" />
+    <ClCompile Include="AegisGuard\Source\Client\Encryption.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\EngineRendering.cpp" />
+    <ClCompile Include="AegisGuard\Source\Threads\External.cpp" />
+    <ClCompile Include="AegisGuard\Source\Windows\Loader.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\Pak.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\PlayerController.cpp" />
+    <ClCompile Include="AegisGuard\Source\Client\Socket.cpp" />
+    <ClCompile Include="AegisGuard\Source\Threads\Threads.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\Travel.cpp" />
+    <ClCompile Include="AegisGuard\Source\Unreal\UnrealFunctions.cpp" />
+    <ClCompile Include="AegisGuard\Source\Windows\VEH.cpp" />
+    <ClCompile Include="AegisGuard\Source\Windows\Windows.cpp" />
+    <ClCompile Include="AegisBoot\Source\Configuration.cpp" />
+    <ClCompile Include="AegisBoot\Source\CrashReporter.cpp" />
+    <ClCompile Include="AegisBoot\Source\Hooks.cpp" />
+    <ClCompile Include="AegisBoot\Source\TLS.cpp" />
+    <ClCompile Include="Vendor\checksum.cpp" />
+    <ClCompile Include="Vendor\ws_client.cpp" />
+    <ClCompile Include="Vendor\mem_scan.cpp" />
+    <ClCompile Include="AegisNet\Source\TelluriumHooks.cpp" />
+    <ClCompile Include="AegisBoot\Source\Bootstrapper.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="AegisNet\Source\Redirection.cpp" />
+    <ClCompile Include="AegisNet\Source\Unreal.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Vendor\block_cipher.h" />
+    <ClInclude Include="AegisGuard\Headers\Encryption.h" />
+    <ClInclude Include="AegisGuard\Headers\Shared.h" />
+    <ClInclude Include="AegisBoot\Headers\ZevaLogo.h" />
+    <ClInclude Include="AegisBoot\Headers\Configuration.h" />
+    <ClInclude Include="AegisBoot\Headers\CrashReporter.h" />
+    <ClInclude Include="AegisBoot\Headers\Hooks.h" />
+    <ClInclude Include="AegisBoot\Headers\Shared.h" />
+    <ClInclude Include="AegisBoot\Headers\TLS.h" />
+    <ClInclude Include="Vendor\checksum.h" />
+    <ClInclude Include="Vendor\ws_client.hpp" />
+    <ClInclude Include="Vendor\hmac.h" />
+    <ClInclude Include="Vendor\json.hpp" />
+    <ClInclude Include="Vendor\lazy_api.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Vendor\helpers.h" />
+    <ClInclude Include="Vendor\minhook.h" />
+    <ClInclude Include="Vendor\mem_scan.h" />
+    <ClInclude Include="EngineSDK\Containers.h" />
+    <ClInclude Include="EngineSDK\Core.h" />
+    <ClInclude Include="EngineSDK\Defs.h" />
+    <ClInclude Include="EngineSDK\Engine.h" />
+    <ClInclude Include="EngineSDK\Includes.h" />
+    <ClInclude Include="EngineSDK\Memcury.h" />
+    <ClInclude Include="EngineSDK\Offsets.h" />
+    <ClInclude Include="Vendor\sha256.h" />
+    <ClInclude Include="Vendor\str_crypt.h" />
+    <ClInclude Include="AegisNet\Headers\Hooks.h" />
+    <ClInclude Include="AegisNet\Headers\Options.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="AegisNet\Headers\Redirection.h" />
+    <ClInclude Include="AegisNet\Headers\Unreal.h" />
+    <ClInclude Include="AegisNet\Headers\URL.h" />
+    <ClInclude Include="Vendor\vm_detect.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Aegis.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Aegis.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

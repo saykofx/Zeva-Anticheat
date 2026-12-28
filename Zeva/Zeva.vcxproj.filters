@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\AegisNet">
+      <UniqueIdentifier>{7c2c7d9c-eea3-4893-b91a-e7b78b403ab2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisNet">
+      <UniqueIdentifier>{6211a11c-4016-46f1-a419-635b6b4af82c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AegisBoot">
+      <UniqueIdentifier>{682ec320-45b2-4cae-b887-b90072d3e866}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisBoot">
+      <UniqueIdentifier>{3e37f109-aab9-4753-9f7f-b8117942172d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard">
+      <UniqueIdentifier>{c71488fe-83de-4a68-a719-905ce3affa1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AegisGuard">
+      <UniqueIdentifier>{0c3fba48-370c-4a84-9786-60e3b5d4f40b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SDK">
+      <UniqueIdentifier>{0e3c6a8c-5881-445e-bf6f-84bfcb1aafcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard\Zeva">
+      <UniqueIdentifier>{6b6f7dd0-b987-4677-a8ed-34c9282f9970}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard\Threads">
+      <UniqueIdentifier>{f9607120-0888-4db7-83e8-f603b9eed3fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard\Unreal">
+      <UniqueIdentifier>{6e8e7b2f-6803-42ee-8bfd-ba5ce39800da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard\Windows">
+      <UniqueIdentifier>{da3313be-4f5c-45e2-b9c0-c1fd686ccc63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AegisGuard\Modules">
+      <UniqueIdentifier>{20caf204-a221-44b9-8949-022570241096}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisNet\Source\TelluriumHooks.cpp">
+      <Filter>Source Files\AegisNet</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisNet\Source\Redirection.cpp">
+      <Filter>Source Files\AegisNet</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisNet\Source\Unreal.cpp">
+      <Filter>Source Files\AegisNet</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisBoot\Source\Bootstrapper.cpp">
+      <Filter>Source Files\AegisBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisBoot\Source\CrashReporter.cpp">
+      <Filter>Source Files\AegisBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisBoot\Source\Hooks.cpp">
+      <Filter>Source Files\AegisBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisBoot\Source\TLS.cpp">
+      <Filter>Source Files\AegisBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="Vendor\mem_scan.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Vendor\ws_client.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisBoot\Source\Configuration.cpp">
+      <Filter>Source Files\AegisBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Client\Encryption.cpp">
+      <Filter>Source Files\AegisGuard\Zeva</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Client\Socket.cpp">
+      <Filter>Source Files\AegisGuard\Zeva</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Threads\AntiDebug.cpp">
+      <Filter>Source Files\AegisGuard\Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Threads\External.cpp">
+      <Filter>Source Files\AegisGuard\Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Threads\Threads.cpp">
+      <Filter>Source Files\AegisGuard\Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\EngineRendering.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\Pak.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\PlayerController.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\Travel.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\UnrealFunctions.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Windows\AntiProxy.cpp">
+      <Filter>Source Files\AegisGuard\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Windows\DirectX.cpp">
+      <Filter>Source Files\AegisGuard\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Windows\Loader.cpp">
+      <Filter>Source Files\AegisGuard\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Windows\VEH.cpp">
+      <Filter>Source Files\AegisGuard\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Windows\Windows.cpp">
+      <Filter>Source Files\AegisGuard\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\Arena.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\BuildingOptions.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\SoftKillFov.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Client\Integrity.cpp">
+      <Filter>Source Files\AegisGuard\Zeva</Filter>
+    </ClCompile>
+    <ClCompile Include="Vendor\checksum.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Client\Integrity.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Unreal\IoStore.cpp">
+      <Filter>Source Files\AegisGuard\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\Iris.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\Quickbar.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Client\HWID.cpp">
+      <Filter>Source Files\AegisGuard\Zeva</Filter>
+    </ClCompile>
+    <ClCompile Include="AegisGuard\Source\Modules\Vivox.cpp">
+      <Filter>Source Files\AegisGuard\Modules</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\CrashReporter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisNet\Headers\Hooks.h">
+      <Filter>Header Files\AegisNet</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisNet\Headers\Options.h">
+      <Filter>Header Files\AegisNet</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisNet\Headers\Redirection.h">
+      <Filter>Header Files\AegisNet</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisNet\Headers\Unreal.h">
+      <Filter>Header Files\AegisNet</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisNet\Headers\URL.h">
+      <Filter>Header Files\AegisNet</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\Shared.h">
+      <Filter>Header Files\AegisBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\Hooks.h">
+      <Filter>Header Files\AegisBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\TLS.h">
+      <Filter>Header Files\AegisBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\lazy_api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\helpers.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\mem_scan.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\str_crypt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisGuard\Headers\Shared.h">
+      <Filter>Header Files\AegisGuard</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\minhook.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Engine.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Includes.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Memcury.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Offsets.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Containers.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Core.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSDK\Defs.h">
+      <Filter>Header Files\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\json.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\ws_client.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisGuard\Headers\Encryption.h">
+      <Filter>Header Files\AegisGuard</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\block_cipher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\hmac.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\sha256.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\Configuration.h">
+      <Filter>Header Files\AegisBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\checksum.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AegisBoot\Headers\ZevaLogo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vendor\vm_detect.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Aegis.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Aegis.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
